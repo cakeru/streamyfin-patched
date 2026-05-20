@@ -420,6 +420,7 @@ export const Home = () => {
               sortBy: section.items?.sortBy,
               sortOrder: section.items?.sortOrder,
               filters: section.items?.filters,
+              genres: section.items?.genres,
               parentId: section.items?.parentId,
             });
             return response.data.Items || [];
